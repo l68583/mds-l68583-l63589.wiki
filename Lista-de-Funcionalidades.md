@@ -1,4 +1,4 @@
-#Func.1 Log in
+## Funcionalidade 1 - Log in
 bla bla bla
 * Registo
 * Criação de evento
