@@ -1,4 +1,4 @@
-* Log in 
+* Log in -->
 * Registo
 * Criação de evento
 * Inscrição no evento
