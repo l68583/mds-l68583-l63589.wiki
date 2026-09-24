@@ -1,6 +1,7 @@
-## Funcionalidade 1 - Log in
+## Func1 - Log in
 bla bla bla
-* Registo
+## Func2 - Registo
+
 * Criação de evento
 * Inscrição no evento
 * Pagamento
