@@ -1,5 +1,5 @@
+Aqui encontra-se a lista de possíveis utilizadores para o software:
 * Jogadores/Inscritos
-* Comentadores
 * Não estudantes
 * Segurança
 * Estudantes
