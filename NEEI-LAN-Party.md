@@ -9,3 +9,4 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 Clica [Aqui](https://github.com/l68583/mds-l68583/wiki/Lista-de-Utilizadores)
 
 ## Lista de Funcionalidades
+Clica [Aqui](https://github.com/l68583/mds-l68583/wiki/Lista-de-Funcionalidades)
