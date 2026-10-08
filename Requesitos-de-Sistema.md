@@ -4,8 +4,24 @@
 
  1.2. O utilizador deve conseguir, em caso de esquecimento da password, pedir para recuperar/alterar a password.
 
+ 1.3. O sistema deve permitir o log-in de utilizadores apartir de terceiros.
+
 2.
 
  2.1. O utilizador deve conseguir criar uma conta com os seus dados pessoais.
 
  2.2. O sistema deve permitir o registo de utilizadores apartir de terceiros.
+
+3.
+
+ 3.1. Os administradores do sistema devem conseguir criar eventos, publicos de forma a todos os utilizadores conseguirem visualizar.
+
+ 3.2. Apenas os administradores do sistema devem conseguir realizar alterações do eventos criados.
+
+4.
+
+ 4.1. O utilizador deverá ter acesso a lista de eventos existentes.
+
+ 4.2. O utilizador devera conseguir increver-se nos eventos dentro do prazo estipulado.
+
+ 4.3. O sistema deve automaticamente criar um ficheiro Excel com a lista de inscritos no evento.
