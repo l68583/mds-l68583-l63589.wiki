@@ -4,13 +4,13 @@
 
  1.2. O utilizador deve conseguir, em caso de esquecimento da password, pedir para recuperar/alterar a password.
 
- 1.3. O sistema deve permitir o log-in de utilizadores apartir de terceiros.
+ 1.3. O sistema deve permitir o log-in de utilizadores através do Google, Facebook, SIIUE.
 
 2.
 
  2.1. O utilizador deve conseguir criar uma conta com os seus dados pessoais.
 
- 2.2. O sistema deve permitir o registo de utilizadores apartir de terceiros.
+ 2.2. O sistema deve permitir o registo de utilizadores através do Google, Facebook, SIIUE.
 
 3.
 
