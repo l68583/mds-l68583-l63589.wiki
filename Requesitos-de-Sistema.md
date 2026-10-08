@@ -25,3 +25,11 @@
  4.2. O utilizador devera conseguir increver-se nos eventos dentro do prazo estipulado.
 
  4.3. O sistema deve automaticamente criar um ficheiro Excel com a lista de inscritos no evento.
+
+5. 
+
+ 5.1. O sistema deve enviar um comprovativo de compra do bilhete.
+
+ 5.2. O sistema deve aceitar os seguintes métodos de pagamento: MBway, Cartões de Crédito/Débito, PayPal, ApplePay, por referência multibanco.
+
+ 5.3. O sistema deve gerar uma referência multibanco, para o utilizador realizar o pagamento
