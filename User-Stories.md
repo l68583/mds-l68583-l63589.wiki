@@ -1,9 +1,6 @@
 1. O sistema permite o utilizador realizar o log-in.
 
-O Zeca é um utilizador que já tem o registo feito no sistema e vai fazer o log-in na plataforma utilizando as suas credenciais que já foram definidas no registo com o objetivo de aceder à sua conta e funcionalidades que o sistema oferece.
-
-
-O Zeca quer fazer o log-in no sistema com a sua conta utilizando o seu email ou username, e passoword já definidas no registo.  
+O Zeca é um utilizador que já tem o registo feito no sistema então para ele realizar o log-in tem uma página com dois campos, um para o username e outro para a password, um botão para verificar se as credenciais estão corretas. No caso de ter colocado as credencias corretamente o log-in está concluído. No caso de as credenciais estarem erradas o sistema informa qual das credencias está errada. No caso de ser a password ele pode alterá-la clicando na frase por debaixo do botão do log-in que diz "Esqueceu-se da sua palavra pass?" que irá levá-lo a outra página que pede para inserir o seu email para começar o processo de alteração de password...
 
 
 
