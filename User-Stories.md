@@ -13,4 +13,6 @@ O António é um utilizador que quer utilizar o sistema pela primeira vez então
 
 3. O sistema possibilita aos administradores a criar eventos.
 
+Um utilizador ou um grupo de utilizadores com permissão administrativa soube que iria ocorrer um novo evento em breve, e foi lhe(s) pedido que fossem ao sistema para criar um novo evento. Assim que fez log-in no sistema foi a zona de criação de eventos para adicionar o mesmo, inserindo os dados do evento e a sua localização. O utilizador ou um grupo de utilizadores consegui-o criar com sucesso o evento.
+
 4. O sistema permite realizar a inscrição nos eventos criados.
