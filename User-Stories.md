@@ -1,6 +1,6 @@
 1. O sistema permite o utilizador realizar o log-in.
 
-O Zeca é um utilizador que já tem o registo feito no sistema e vai fazer o log-in na plataforma utilizando as suas credenciais definidas no registo para que possa aceder à sua conta e funcionalidades que o sistema oferece.
+O Zeca é um utilizador que já tem o registo feito no sistema e vai fazer o log-in na plataforma utilizando as suas credenciais que já foram definidas no registo com o objetivo de aceder à sua conta e funcionalidades que o sistema oferece.
 
 
 O Zeca quer fazer o log-in no sistema com a sua conta utilizando o seu email ou username, e passoword já definidas no registo.  
@@ -9,7 +9,7 @@ O Zeca quer fazer o log-in no sistema com a sua conta utilizando o seu email ou 
 
 2. O sistema permite realizar o registo de uma conta por parte do utilizador.
 
-O António é um utilizador que vai usufruir do sistema pela primeira vez, logo deverá realizar o registo no sistema com as suas credencias, que deveram ser o email o seu nome próprio, o seu username, password, nif e se for estudante devera tambem submeter um certeficado de matricula. 
+O António é um utilizador que quer utilizar o sistema pela primeira vez então ele realiza o registo no sistema preenchendo os campos: email, primeiro e último nome, o username e password. Como ele é estudante vai selecionar no campo de "estatuto" como estudante e consquentemente vai ter que submeter o certeficado de matricula ou uma fotografia do cartão da universidade que frequenta no campo onde diz para dar upload de um ficheiro. Se ele não fosse estudante não teria que dar upload de nenhum ficheiro e o registo estaria concluído.   
 
 3. O sistema possibilita aos administradores a criar eventos.
 
