@@ -1,4 +1,5 @@
 1. O sistema permite o utilizador realizar o log-in.
+
 O Zeca é um utilizador que já tem o registo feito no sistema e vai fazer o log-in na plataforma utilizando as suas credenciais definidas no registo para que possa aceder à sua conta e funcionalidades que o sistema oferece.
 
 
