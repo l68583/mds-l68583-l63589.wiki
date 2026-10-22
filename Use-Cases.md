@@ -13,6 +13,10 @@
 > 4a: O sistema averigua que já existe um ator com esse Username/Email 
 > > 1. O ator vai alterar o Username/Email
 
+
+***
+
+
 **Nome:** Log-in no sistema
 
 **Ator Principal** Utilizadores e Administradores 
