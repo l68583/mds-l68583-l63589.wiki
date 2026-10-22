@@ -41,6 +41,20 @@
 **Ator Principal** Organizadores
 
 **Comportamento normal:** 
-> 1. 
+> 1. O ator entra dentro do sistema e entra na pagina de eventos
+> 2. O ator clica no botão de criar um novo evento
+> 3. O ator devera inserir qual o tipo de evento
+> 4. O ator insere a data do evento
+> 5. O ator irá inserir onde irá decorrer o evento
+> 6. O ator limita o maximo de participantes
+> 7. O sistema realizará a verificação dos dados
+> 8. O sistema confirma a criação do evento
 
 **Comportamento alternativo:**
+> 3a: O tipo de evento inserido já existe a decorrer
+> > 1. O sistema irá notificar a existencia do evento a decorrer
+
+> 4a: O evento que está a tentar criar naquela data já existe
+> > 1. O sistima irá questionar se quer alterar a data da criação do evento ou se quer cancelar a criação do evento, pois já existe aquele mesmo evento
+
+> 5a: 
