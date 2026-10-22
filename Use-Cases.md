@@ -55,6 +55,7 @@
 > > 1. O sistema irá notificar a existencia do evento a decorrer
 
 > 4a: O evento que está a tentar criar naquela data já existe
-> > 1. O sistima irá questionar se quer alterar a data da criação do evento ou se quer cancelar a criação do evento, pois já existe aquele mesmo evento
+> > 1. O sistema irá questionar se quer alterar a data da criação do evento ou se quer cancelar a criação do evento, pois já existe aquele mesmo evento
 
-> 5a: 
+> 5a: O local onde deseja que o evento ocorra já se encontra ocupado
+> > 1. O sistema avisa que o local que deseja para a criação do evento se encontra ocupado e se deseja inserir um novo local ou se deseja cancelar a criação do evento
