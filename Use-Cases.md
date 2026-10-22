@@ -22,3 +22,12 @@
 **Ator Principal** Utilizadores e Administradores 
 
 **Comportamento normal:** 
+> 1. O ator entra no sistema
+> 2. O autor preenche os campos do log-in 
+> 3. O sistema verifica se as credenciais estão corretas
+> 4. O sistema autoriza o log-in
+> 5. O ator entra na sua conta
+
+**Comportamento alternativo:**
+> 4a: O sistema não autoriza o log-in
+> > 1. O ator insere as credenciais de novo ou altera email/password
