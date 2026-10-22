@@ -31,3 +31,16 @@
 **Comportamento alternativo:**
 > 4a: O sistema não autoriza o log-in
 > > 1. O ator insere as credenciais de novo ou altera email/password
+
+
+***
+
+
+**Nome:** Criar um Evento no sistema
+
+**Ator Principal** Organizadores
+
+**Comportamento normal:** 
+> 1. 
+
+**Comportamento alternativo:**
